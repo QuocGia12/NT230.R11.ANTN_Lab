@@ -67,7 +67,6 @@ Những phương pháp để có thể tạo SSN động(thay đổi thành giá
 
 Ưu điểm:
 - Lấy SSN trực tiếp từ môi trường hiện tại.
-- Không cần hardcode bảng SSN.
 - Không cần biết trước Windows build.
 
 Nhược điểm:
